@@ -1,0 +1,362 @@
+/**--------START GLOBAL Structure------------------- */
+*{
+  padding: 0;
+  margin: 0;
+  scroll-padding: 61px;
+
+}
+
+body{
+ font-family: var(--main-font);
+ font-size: 14px;
+  transition: all 1s
+}
+img{
+  display: block;
+  width: 100%;
+}
+ul li {
+  list-style-type: none;
+}
+
+a{
+  text-decoration: none;
+}
+h1,h2,h3,h4,h5,h6{
+font-family: var(--header-fonts);
+}
+
+
+.section-padding{
+  padding: 80px 0;
+}
+:root{
+--header-fonts:"Montserrat", sans-serif;
+--main-font: "Poppins", sans-serif;
+--header-color:#343434;
+--text-color:#748182;
+--primary-bg-Color:#F7F7F7;
+--black-color:#1C1C1C;
+--white-color:#FFFFFF;
+--card-color:#5B5B5B;
+
+}
+
+.custom-text-color{
+  color: var(--text-color);
+}
+.custom-color{
+  color: var(--header-color);
+}
+
+
+/*!-------- END GLOBAL Structure------------------- */
+/* & START NAV-BAR--------------------------------- */
+
+nav.navbar{
+      box-shadow: 0px 30px 50px rgba(0, 0, 0, 0.05);
+}
+nav .navbar-logo{
+  color: var(--black-color);
+  font-weight: 800;
+  font-size: 18px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+ font-family: var(--header-fonts);
+}
+
+nav.navbar-default .navbar-nav li a{
+  position: relative;
+}
+
+nav.navbar-default .navbar-nav > li > a:after{
+content: '';
+width: 0%;
+height: 2px;
+background-color: var(--black-color);
+position: absolute;
+bottom:8px;
+left: 8px;
+visibility:hidden;
+transition: 1s all;
+}
+
+nav.navbar-default .navbar-nav > li .active:after {
+    width: 70%;
+  visibility: visible;
+  }
+    
+
+nav.navbar-default .navbar-nav li:hover a::after,
+body:has(#home:target) .navbar-nav a[href="#home"]::after,
+body:has(#about:target) .navbar-nav a[href="#about"]::after,
+body:has(#services:target) .navbar-nav a[href="#services"]::after,
+body:has(#works:target) .navbar-nav a[href="#works"]::after,
+body:has(#clients:target) .navbar-nav a[href="#clients"]::after,
+body:has(#team:target) .navbar-nav a[href="#team"]::after,
+body:has(#contacts:target) .navbar-nav a[href="#contacts"]::after{
+  visibility: visible;
+  width: 70%;
+}
+
+/* ! END NAV-BAR--------------------------------- */
+
+/* * START HOME-SECTION--------------------------------- */
+
+.home{
+  background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.5)) ,url(../imgs/bg.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 100vh
+}
+
+.home .social-icon span i{
+  width: 35px;
+  height: 35px;
+  line-height: 35px;
+  border-radius: 50%;
+  background-color: rgba(0,0,0,0.5);
+  text-align: center;
+  margin: 0 auto;
+}
+
+/* !END HEADER SECTION--------------------------- */
+
+/*  * START About Section----------------------- -- */
+
+.about-section .hero-img{
+  position: relative;
+}
+
+.about-section .hero-img::after{
+  content: '';
+  width: 80%;
+  height: 80%;
+  position: absolute;
+  left: -30px;
+  bottom: -30px;
+background-attachment: fixed;
+  background-image: url(../imgs/dots.png);
+  background-repeat: repeat;
+  z-index: -1;
+}
+
+.about-section .content span{
+  letter-spacing: 2px;
+}
+
+.about-section .content .butons a :hover.download {
+  background-color: var(--white-color);
+  color: var(--black-color);
+  transition: all 1s;
+}
+.about-section .content .butons a :hover.contact {
+transition: all 1s;
+}
+
+.about-section .skills-progress .item .progress{
+  position: relative;
+  box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+  margin-top: 30px;
+  padding: 8px 15px;
+}
+
+
+.about-section .skills-progress .item .progress span{
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background-color: var(--black-color);
+  border-radius: 4px;
+}
+.about-section .skills-progress .item .progress h6{
+  z-index: 2;
+  font-size: 13px;
+  color: var(--white-color);
+  position: relative;
+  top: -8px;
+  left: 4px;
+}
+
+.progress span{
+  display: inline-block;
+}
+
+.about-section .skills-progress .item .progress span::after{
+  content: attr(data-value);
+  position: absolute;
+  top: 0;
+ right:10px;
+  font-size: 12px;
+  color: var(--white-color);
+}
+/*  ! END About Section----------------------- -- */
+
+/*  * START services Section----------------------- -- */
+
+
+/* ---mutual section header---- */
+.section-header h2{
+  position: relative;
+  z-index: 2;
+}
+.section-header h2::after{
+  content: '';
+  width: 100%;
+  height: 25px;
+  background-image: url(../imgs/dots.png);
+  background-repeat: repeat;
+  position: absolute;
+  bottom: -1px;
+  left: 0px;
+  transform: translateX(50%) , translateY(50%);
+  z-index: -1;
+}
+
+.services .icon i{
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: var(--primary-bg-Color);
+  transition: all .5s;
+  
+}
+.services .row .inner{
+box-shadow: 0px 10px 30px -8px rgba(0, 0, 0, 0.1);
+}
+
+.services .inner :hover i{
+  background-color: var(--black-color);
+  color: var(--white-color);
+}
+
+/*  ! END services Section----------------------- -- */
+
+/* * START Portfolio  Section ---------------------*/
+
+.nav .nav-item .nav-link{
+  color: var(--black-color);
+  background-color: unset;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+ .inner .s-icons a i{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--header-color);
+  color: var(--white-color);
+  transition: all .5s;
+  text-align: center;
+  margin: 0 auto;
+  transform: translateY(200%);
+}
+ .inner .layer-overlay:hover a i{
+  transform: translateY(0);
+
+ }
+.inner .s-icons a i:hover{
+ background-color: var(--white-color);
+ color: var(--black-color);
+ border: 1px solid black;
+  }
+
+.inner .layer-overlay{
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: 5px;
+  bottom: 5px;
+ background-color: rgba(255, 253, 253, 0.958);
+ transition: .5s all;
+ opacity: 0;
+}
+
+.inner .layer-overlay:hover{
+  opacity: 1;
+  
+}
+
+/*  ! END portfolio Section----------------------- -- */
+
+/*  * start  clients Section----------------------- -- */
+.carousel-inner .carousel-item img{
+  width: 10%;
+  display: block;
+}
+
+.carousel-indicators [data-bs-target]{
+  width: 10px;
+  height: 10px;
+  background-color: var(--card-color);
+ border: unset;
+ transition: .5s all;
+ border-radius: 50%;
+}
+
+
+/*  ! END clients Section----------------------- -- */
+
+/*  ^ Start Team Section-------------------------------> */
+
+.card .hero-photo .layer{
+    position: absolute;
+  top: 8px;
+  left: 8px;
+  right: 8px;
+  bottom: 8px;
+ background-color: rgba(255, 253, 253, 0.958);
+ transition: all .5s ease-in-out;
+ opacity: 0;
+}
+
+.card .hero-photo .layer:hover{
+ opacity: 1;
+ transform:scale(1,1) rotateY(180deg);  
+}
+
+.card .hero-photo img{
+  transition: .5s all;
+}
+
+.card .hero-photo:hover img{
+  transform: scale(1.1);
+}
+
+.card .social-icons a i{
+ width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--header-color);
+  color: var(--white-color);
+  transition: all .5s;
+
+}
+
+.card .social-icons a i:hover{
+  background-color: var(--white-color);
+ color: var(--black-color);
+ border: 1px solid black;
+}
+
+/*  ! END Team Section-------------------------------> */
+
+.icons i{
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: var(--primary-bg-Color);
+  transition: all .5s;
+  
+}
+
+
+.contact-iconns :hover i{
+  background-color: var(--black-color);
+  color: var(--white-color);
+}
+
+
+
